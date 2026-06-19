@@ -1,4 +1,5 @@
 name=Ponbo
+version=0.1.0
 author=Penbu
 voice=Penbu
 image=icon.bmp
