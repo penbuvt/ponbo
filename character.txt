@@ -1,3 +1,4 @@
 name=Ponbo
 author=Penbu
 voice=Penbu
+image=icon.bmp
