@@ -1,7 +1,7 @@
 Ponbo UTAU Voice Bank
 =====================
 
-Ponbo is a Japanese CV male voice bank for UTAU by Penbu.
+Ponbo is a Japanese CVVC male voice bank for UTAU by Penbu.
 
 The latest sources are available on GitHub at:
 https://github.com/penbuvt/ponbo
