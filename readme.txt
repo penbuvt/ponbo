@@ -57,6 +57,7 @@ Credits
 - Voice provider: Penbu, https://www.penbuvt.ca/
 - Base oto: Salem Wasteland JP 8-Mora CVVC (CC BY-SA 4.0), https://utau.felinewasteland.com/jp/cvvc
 
+
 Terms of use
 ------------
 
