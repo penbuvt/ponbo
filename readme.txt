@@ -6,6 +6,50 @@ Ponbo is a Japanese CVVC male voice bank for UTAU by Penbu.
 The latest sources are available on GitHub at:
 https://github.com/penbuvt/ponbo
 
+
+Installation
+------------
+
+Refer to your software's instructions for installing voice banks.
+
+
+Usage
+-----
+
+The voice bank is romaji-encoded and kana-aliased following
+the Salem Wasteland conventions: https://utau.felinewasteland.com/jp/overview#note
+
+It is primarly intended to be used as a JP CVVC bank, but aliases are
+present to make it usable as a JP CV bank.
+
+The voice bank includes several extra phonemes that cover Japanese
+allophones and a limited set of English phonemes as listed in the Salem
+Wasteland 8-mora CVVC extras: https://utau.felinewasteland.com/jp/cvvc#8xtra
+
+Quoting the Salem Wasteland page for the extra phonemes:
+
+> For non-standardized kana / romanization, I followed common conventions
+> or else used what felt logical.
+>
+> - The syllabic nasal [ん] is represented with [N] in some VCV and CVVC
+>   lists (but not their aliases) to indicate its varied pronunciation.
+> - Syllabic nasals in vowel strings are marked as [ん・ン・ン2] or [n,
+>   ng, m].
+> - [ng] as a CV may use the <k> hiragana set with handakuten, e.g. [か゜],
+>   but this is more difficult to type so instead I use the <g> katakana
+>   set, like [ガ].
+> - [th] as in <thing> and [dh] as in <this> use the <s> and <z> katakana
+>   sets, e.g. [サ・ザ]. [dhi] and [zhi] are differentiated as [ジ・ジィ].
+> - Other reclists may use [rr] to represent an English <r> instead of a
+>   trilled <r>. I include both by having English <r> be written as [wr],
+>   which follows English orthography and alludes to its manner of
+>   articulation.
+> - There is not a good way to differentiate between the four liquids [r,
+>   l, rr, wr] in kana, so I put a [2] after the less commonly used
+>   phonemes, e.g. [ら・ラ・ら2・ラ2].
+> - [を] is treated as if it is pronounced as [うぉ] rather than [お].
+
+
 Credits
 -------
 
